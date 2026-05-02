@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>You Don't Have a Data Problem — You Have a Data Visibility Problem | MetaSight by SG2 Technologies</title>
+  <meta name="description" content="MetaSight by SG2 Technologies is an enterprise data governance platform offering automated data cataloging, end-to-end lineage, sensitive data classification, and stewardship workflows. Secure your enterprise data today." />
+  <meta name="keywords" content="MetaSight, data governance, enterprise data catalog, data lineage, sensitive data classification, data stewardship, SG2 Technologies, GDPR compliance, DPDP Act, HIPAA, ISO 27001, data security India, Chennai, data discovery, zero trust data" />
+  <meta name="author" content="SG2 Technologies" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://gopithecheetah.github.io/sg2-blog/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="You Don't Have a Data Problem — You Have a Data Visibility Problem | MetaSight" />
+  <meta property="og:description" content="Most enterprises don't know where their sensitive data lives. MetaSight by SG2 Technologies changes that — with automated cataloging, lineage, and classification built for regulated industries." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://metasight.pentity.com" />
+  <meta property="og:site_name" content="SG2 Technologies" />
+
+  <!-- Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "You Don't Have a Data Problem — You Have a Data Visibility Problem",
+    "description": "How MetaSight by SG2 Technologies helps enterprises discover, classify, and govern their sensitive data.",
+    "author": { "@type": "Organization", "name": "SG2 Technologies" },
+    "publisher": { "@type": "Organization", "name": "SG2 Technologies" },
+    "datePublished": "2025-05-02",
+    "keywords": "MetaSight, data governance, data catalog, data lineage, SG2 Technologies"
+  }
+  </script>
+
+  <style>
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 18px;
+      line-height: 1.8;
+      color: #1a1a1a;
+      background: #ffffff;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    /* ── HEADER ── */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 2px solid #1a1a1a;
+      padding-bottom: 14px;
+      margin-bottom: 44px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand {
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #1a1a1a;
+      text-decoration: none;
+    }
+
+    .brand span { color: #0057b8; }
+
+    .header-cta {
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      font-weight: bold;
+      background: #0057b8;
+      color: #fff;
+      padding: 7px 16px;
+      text-decoration: none;
+      border-radius: 3px;
+      letter-spacing: 0.5px;
+    }
+
+    /* ── ARTICLE META ── */
+    .category {
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #0057b8;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      line-height: 1.2;
+      font-weight: bold;
+      margin: 0 0 20px;
+      color: #111;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: #444;
+      font-style: italic;
+      margin-bottom: 18px;
+      border-left: 3px solid #0057b8;
+      padding-left: 14px;
+    }
+
+    .meta {
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 36px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid #eee;
+    }
+
+    /* ── PRODUCT BADGE ── */
+    .product-badge {
+      display: inline-block;
+      background: #eef4ff;
+      border: 1px solid #b3cef5;
+      color: #0057b8;
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 6px 14px;
+      border-radius: 3px;
+      margin-bottom: 32px;
+      text-decoration: none;
+    }
+
+    .product-badge:hover { background: #ddeaff; }
+
+    /* ── HEADINGS ── */
+    h2 {
+      font-size: 1.3rem;
+      font-weight: bold;
+      margin: 44px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #e0e0e0;
+      color: #111;
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      font-weight: bold;
+      margin: 28px 0 8px;
+      color: #0057b8;
+    }
+
+    p { margin: 0 0 18px; }
+
+    ul, ol { margin: 0 0 18px 24px; padding: 0; }
+    li { margin-bottom: 9px; }
+
+    strong { font-weight: bold; color: #111; }
+
+    a { color: #0057b8; }
+
+    /* ── PULL QUOTE ── */
+    blockquote {
+      margin: 36px 0;
+      padding: 18px 26px;
+      border-left: 4px solid #0057b8;
+      background: #f5f8ff;
+      font-style: italic;
+      font-size: 1.08rem;
+      color: #222;
+      border-radius: 0 4px 4px 0;
+    }
+
+    /* ── CALLOUT BOXES ── */
+    .box {
+      padding: 18px 22px;
+      margin: 28px 0;
+      border-radius: 3px;
+    }
+
+    .box-label {
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .box p { margin: 0; font-size: 0.96rem; }
+
+    .box.warn {
+      background: #fffbf0;
+      border: 1px solid #f0d070;
+      border-left: 4px solid #d08000;
+    }
+    .box.warn .box-label { color: #c07000; }
+
+    .box.info {
+      background: #f0f7ff;
+      border: 1px solid #b3d4f5;
+      border-left: 4px solid #0057b8;
+    }
+    .box.info .box-label { color: #0057b8; }
+
+    .box.success {
+      background: #f0fff5;
+      border: 1px solid #90d8a8;
+      border-left: 4px solid #1a8a40;
+    }
+    .box.success .box-label { color: #1a7035; }
+
+    /* ── FEATURE GRID ── */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 28px 0;
+    }
+
+    .feature-card {
+      border: 1px solid #dde8f5;
+      padding: 18px 18px;
+      border-radius: 4px;
+      background: #fafcff;
+    }
+
+    .feature-card h3 {
+      margin: 0 0 8px;
+      font-size: 0.97rem;
+      color: #0057b8;
+    }
+
+    .feature-card p {
+      margin: 0;
+      font-size: 0.88rem;
+      line-height: 1.6;
+      color: #444;
+      font-family: Arial, sans-serif;
+    }
+
+    /* ── STAT ROW ── */
+    .stat-row {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin: 28px 0;
+      text-align: center;
+    }
+
+    .stat-box {
+      flex: 1;
+      min-width: 130px;
+      border: 1px solid #dde8f5;
+      padding: 16px 12px;
+      border-radius: 4px;
+      background: #f5f9ff;
+    }
+
+    .stat-num {
+      font-family: Arial, sans-serif;
+      font-size: 1.7rem;
+      font-weight: bold;
+      color: #0057b8;
+      display: block;
+    }
+
+    .stat-label {
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      color: #666;
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+
+    /* ── COMPLIANCE TAGS ── */
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 16px 0 24px;
+    }
+
+    .tag {
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      font-weight: bold;
+      background: #eef4ff;
+      border: 1px solid #b3cef5;
+      color: #0057b8;
+      padding: 4px 12px;
+      border-radius: 100px;
+    }
+
+    /* ── DIVIDER ── */
+    hr {
+      border: none;
+      border-top: 1px solid #e0e0e0;
+      margin: 44px 0;
+    }
+
+    /* ── CONTACT ── */
+    .contact-section {
+      background: #f4f8ff;
+      border: 1px solid #c5d9f0;
+      border-top: 4px solid #0057b8;
+      padding: 32px 36px;
+      margin-top: 48px;
+      border-radius: 0 0 4px 4px;
+    }
+
+    .contact-section h2 {
+      border: none;
+      margin-top: 0;
+      font-size: 1.3rem;
+      padding: 0;
+      color: #0057b8;
+    }
+
+    .contact-section .tagline {
+      font-size: 1rem;
+      color: #444;
+      font-style: italic;
+      margin-bottom: 22px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .contact-group h4 {
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #888;
+      margin: 0 0 10px;
+    }
+
+    .contact-group p {
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      margin: 0 0 8px;
+      color: #222;
+    }
+
+    .contact-group a { color: #0057b8; text-decoration: none; }
+    .contact-group a:hover { text-decoration: underline; }
+
+    .company-mini-stats {
+      margin-top: 28px;
+      padding-top: 22px;
+      border-top: 1px solid #c5d9f0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .mini-stat {
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+      color: #444;
+    }
+
+    .mini-stat strong { color: #0057b8; }
+
+    /* ── FOOTER ── */
+    footer {
+      margin-top: 48px;
+      border-top: 1px solid #e0e0e0;
+      padding-top: 20px;
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      color: #999;
+      text-align: center;
+      line-height: 1.8;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      h1 { font-size: 1.55rem; }
+      .feature-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .stat-row { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <a class="brand" href="https://metasight.pentity.com" target="_blank">SG2<span>.</span>Technologies</a>
+  <a class="header-cta" href="#contact">Talk to an Expert →</a>
+</header>
+
+<!-- ARTICLE -->
+<div class="category">Data Governance · Enterprise Security · MetaSight</div>
+
+<h1>You Don't Have a Data Problem — You Have a Data Visibility Problem</h1>
+
+<p class="subtitle">Most enterprises are sitting on a goldmine of data they can't see, can't classify, and can't protect. MetaSight changes that — from day one.</p>
+
+<div class="meta">By SG2 Technologies &nbsp;·&nbsp; May 2025 &nbsp;·&nbsp; 7 min read</div>
+
+<a class="product-badge" href="https://metasight.pentity.com" target="_blank">🔗 Explore MetaSight → metasight.pentity.com</a>
+
+<!-- STATS -->
+<div class="stat-row">
+  <div class="stat-box">
+    <span class="stat-num">80%</span>
+    <div class="stat-label">of enterprise data is unclassified or unknown</div>
+  </div>
+  <div class="stat-box">
+    <span class="stat-num">€20M+</span>
+    <div class="stat-label">max GDPR fine per violation</div>
+  </div>
+  <div class="stat-box">
+    <span class="stat-num">74%</span>
+    <div class="stat-label">of breaches involve data that wasn't supposed to be there</div>
+  </div>
+  <div class="stat-box">
+    <span class="stat-num">98%</span>
+    <div class="stat-label">SG2 client satisfaction rate</div>
+  </div>
+</div>
+
+<h2>The Real Reason Enterprises Fail at Data Security</h2>
+
+<p>Ask any CISO whether they know exactly where their sensitive data lives — every customer record, every personal identifier, every confidential file — and most will pause. The honest answer is almost always: <em>not entirely.</em></p>
+
+<p>This isn't negligence. It's the inevitable result of years of cloud migration, SaaS adoption, mergers, and data sprawl. Sensitive data ends up in unexpected places — an S3 bucket from a legacy project, a shared drive no one audited, a database cloned for testing that never got cleaned up.</p>
+
+<p>You cannot protect data you cannot see. And you cannot comply with GDPR, India's DPDP Act, HIPAA, or ISO 27001 if you don't know where your sensitive data is.</p>
+
+<div class="box warn">
+  <div class="box-label">⚠ The Hard Truth</div>
+  <p>Regulatory bodies don't accept "we didn't know" as a defence. GDPR fines have exceeded €1.2 billion globally. India's DPDP Act 2023 carries penalties up to ₹250 crore. The liability is real — and it starts with data you didn't know you had.</p>
+</div>
+
+<h2>Introducing MetaSight — Enterprise Data Governance, Simplified</h2>
+
+<p><strong>MetaSight</strong> is SG2 Technologies' proprietary enterprise data governance platform. It is built specifically for organisations that operate in regulated industries and need to move beyond spreadsheet-based data inventories, manual classification processes, and reactive compliance postures.</p>
+
+<p>MetaSight gives you complete visibility into your data estate — what you have, where it lives, who can access it, how it flows, and whether it is properly classified and protected. All of this, automated and continuously updated.</p>
+
+<blockquote>"Data governance is not a one-time audit. It is a continuous discipline — and MetaSight is the platform that makes that discipline practical at enterprise scale."</blockquote>
+
+<h2>What MetaSight Does — The Four Core Capabilities</h2>
+
+<h3>1. Automated Data Discovery and Cataloging</h3>
+<p>MetaSight automatically scans your connected data sources — cloud storage, databases, SaaS applications, on-premise systems — and builds a unified, searchable catalog of every data asset in your organisation. No manual inventories. No stale spreadsheets. A living, continuously updated catalog that reflects your actual data estate.</p>
+
+<h3>2. End-to-End Data Lineage</h3>
+<p>See exactly where every piece of data came from, how it has been transformed, and where it is going. MetaSight maps the complete journey of data across your pipelines and systems — giving your data engineering, compliance, and security teams a single source of truth for data provenance. When regulators ask "where did this data come from?" — you have the answer, instantly.</p>
+
+<h3>3. Sensitive Data Classification</h3>
+<p>MetaSight automatically identifies and classifies sensitive data — personally identifiable information (PII), financial records, health data, confidential IP — across your entire data estate. Classification rules are built around the frameworks that matter to your industry: GDPR, DPDP, HIPAA, PCI DSS, and ISO 27001. When sensitive data appears somewhere it shouldn't, MetaSight flags it immediately.</p>
+
+<h3>4. Stewardship Workflows and Access Governance</h3>
+<p>Knowing where data is means nothing without the ability to act on it. MetaSight provides built-in stewardship workflows — assigning data ownership, managing access requests, enforcing retention and deletion policies, and tracking remediation actions. Every decision is logged, auditable, and exportable for regulatory evidence.</p>
+
+<div class="feature-grid">
+  <div class="feature-card">
+    <h3>🔍 Data Discovery</h3>
+    <p>Automated scanning across cloud, on-premise, and SaaS sources. Continuous, not periodic.</p>
+  </div>
+  <div class="feature-card">
+    <h3>🗂 Unified Data Catalog</h3>
+    <p>A single searchable view of every data asset in your organisation, always up to date.</p>
+  </div>
+  <div class="feature-card">
+    <h3>🔗 End-to-End Lineage</h3>
+    <p>Complete data provenance — origin, transformations, destinations — across all pipelines.</p>
+  </div>
+  <div class="feature-card">
+    <h3>🏷 Sensitive Data Classification</h3>
+    <p>Automated PII, financial, and health data detection mapped to your compliance frameworks.</p>
+  </div>
+  <div class="feature-card">
+    <h3>👥 Stewardship Workflows</h3>
+    <p>Assign ownership, manage access requests, and track remediation — all in one platform.</p>
+  </div>
+  <div class="feature-card">
+    <h3>📋 Audit-Ready Reporting</h3>
+    <p>Exportable evidence packs for GDPR, DPDP, HIPAA, ISO 27001, and SOC 2 audits.</p>
+  </div>
+</div>
+
+<h2>The Compliance Frameworks MetaSight Supports</h2>
+
+<p>MetaSight is purpose-built for organisations operating under regulatory obligations. Whether you are navigating India's new data protection law, GDPR in Europe, HIPAA in healthcare, or building toward ISO 27001 certification, MetaSight provides the data visibility and evidence collection your compliance programme needs.</p>
+
+<div class="tag-row">
+  <span class="tag">India DPDP Act 2023</span>
+  <span class="tag">GDPR</span>
+  <span class="tag">HIPAA</span>
+  <span class="tag">ISO 27001</span>
+  <span class="tag">SOC 2</span>
+  <span class="tag">PCI DSS</span>
+  <span class="tag">CCPA</span>
+  <span class="tag">NIS2</span>
+</div>
+
+<p>For Indian enterprises in particular, the DPDP Act 2023 introduces obligations around data discovery, consent management, data principal rights, and breach notification — all of which require a clear, accurate, and current map of your data estate. MetaSight provides exactly that foundation.</p>
+
+<h2>Who Needs MetaSight Right Now</h2>
+
+<p>While any data-driven enterprise benefits from MetaSight, the urgency is highest for organisations in these sectors:</p>
+
+<ul>
+  <li><strong>Financial Services and Banking</strong> — Customer financial data, transaction records, and KYC information scattered across systems that were never designed to talk to each other.</li>
+  <li><strong>Healthcare and Pharma</strong> — Patient health records governed by HIPAA and DPDP, clinical trial data, and sensitive research information with strict access and retention requirements.</li>
+  <li><strong>Technology and SaaS Companies</strong> — Rapid scaling means data ends up in dozens of environments. Knowing what you hold — and where — is both a compliance obligation and a competitive necessity.</li>
+  <li><strong>Legal and Professional Services</strong> — Attorney-client privileged information, M&A due diligence data, and confidential client records requiring strict access governance.</li>
+  <li><strong>Government and Public Sector</strong> — Citizen data governance under evolving national data protection frameworks.</li>
+  <li><strong>Retail and E-Commerce</strong> — Customer PII, payment data, and purchase history across multi-cloud and on-premise environments.</li>
+</ul>
+
+<h2>Why MetaSight Is Different</h2>
+
+<p>The data governance market is crowded with tools that promise visibility but deliver complexity. MetaSight was built differently — by a team that has spent years implementing data governance programmes for regulated enterprises and has seen what actually works in practice.</p>
+
+<div class="box success">
+  <div class="box-label">✅ MetaSight Advantage</div>
+  <p>Unlike heavyweight enterprise platforms that take 18 months to deploy, MetaSight is designed for rapid time-to-value. Most organisations have their first automated data catalog and classification results within weeks — not quarters.</p>
+</div>
+
+<p>MetaSight integrates with the tools your team already uses — Collibra, Alation, Atlan, Snowflake, Databricks, and more — so you are extending your existing investment, not ripping it out. And because it is built and supported by SG2 Technologies, you get the expertise of a team that has delivered data governance across regulated industries in India, UK, US, Australia, Singapore, and UAE.</p>
+
+<h2>What a MetaSight Engagement Looks Like</h2>
+
+<ol>
+  <li><strong>Discovery Sprint (Week 1–2)</strong> — We connect MetaSight to your data sources and run the initial automated discovery. You get your first complete view of your data estate — typically revealing significantly more than expected.</li>
+  <li><strong>Classification and Risk Mapping (Week 3–4)</strong> — Sensitive data is automatically classified. We work with your team to validate, refine, and prioritise based on regulatory exposure and business risk.</li>
+  <li><strong>Lineage Mapping</strong> — End-to-end data flow documentation across your pipelines, giving you provenance visibility for compliance and audit purposes.</li>
+  <li><strong>Stewardship Configuration</strong> — We configure ownership assignments, access governance workflows, and retention/deletion policy automation aligned to your compliance frameworks.</li>
+  <li><strong>Ongoing Governance</strong> — MetaSight runs continuously, alerting your team when new sensitive data appears, when access patterns deviate, or when retention policies are breached. Compliance is no longer a once-a-year exercise.</li>
+</ol>
+
+<blockquote>"Data governance is not a project with a finish line. MetaSight turns it into a continuous, automated capability — so your team can focus on decisions, not data hunting."</blockquote>
+
+<h2>The Bottom Line</h2>
+
+<p>Every enterprise has data risk it doesn't fully understand. The question is whether you discover it on your own terms — through a structured governance programme — or whether you discover it through a regulator's enforcement notice or a breach notification requirement.</p>
+
+<p>MetaSight gives you the former. Automated, continuous, and built for the compliance frameworks that govern your industry.</p>
+
+<p>SG2 Technologies has delivered data governance across 20+ enterprise projects globally, with a 98% client satisfaction rate. MetaSight is the platform we built because we couldn't find one that met the real-world needs of regulated industries. You can see it in action at <a href="https://metasight.pentity.com" target="_blank">metasight.pentity.com</a>.</p>
+
+<p><strong>If your organisation can't answer "where is your sensitive data?" with confidence — that is where we start.</strong></p>
+
+<hr />
+
+<!-- CONTACT -->
+<div class="contact-section" id="contact">
+  <h2>Get Started with MetaSight</h2>
+  <p class="tagline">Talk to our data governance team. We'll show you exactly what MetaSight finds in your environment — no obligation.</p>
+
+  <div class="contact-grid">
+    <div class="contact-group">
+      <h4>Contact SG2 Technologies</h4>
+      <p>📧 <a href="mailto:info@sg2technologies.com">info@sg2technologies.com</a></p>
+      <p>📞 <a href="tel:+917708233529">+91 77082 33529</a></p>
+      <p>📍 Chennai, India</p>
+      <p>🌍 India · UK · US · Australia · Singapore · UAE</p>
+    </div>
+    <div class="contact-group">
+      <h4>Our Platforms</h4>
+      <p>🔵 <a href="https://metasight.pentity.com" target="_blank">MetaSight — Data Governance</a></p>
+      <p>🔵 <a href="https://threatvantage.pentity.com" target="_blank">ThreatVantage — Threat Intelligence</a></p>
+      <p>🔵 <strong>DPDP Compliance Platform</strong> — India DPDP Act 2023</p>
+      <p>🔵 <strong>CyberLab Academy</strong> — Cyber Range Training</p>
+    </div>
+  </div>
+
+  <div class="company-mini-stats">
+    <span class="mini-stat"><strong>20+</strong> Projects Delivered</span>
+    <span class="mini-stat"> · </span>
+    <span class="mini-stat"><strong>5+</strong> Proprietary Platforms</span>
+    <span class="mini-stat"> · </span>
+    <span class="mini-stat"><strong>98%</strong> Client Satisfaction</span>
+    <span class="mini-stat"> · </span>
+    <span class="mini-stat"><strong>5,000+</strong> Professionals Trained</span>
+    <span class="mini-stat"> · </span>
+    <span class="mini-stat"><strong>15+</strong> Integrations</span>
+    <span class="mini-stat"> · </span>
+    <span class="mini-stat">Founded <strong>2020</strong></span>
+  </div>
+</div>
+
+<footer>
+  © 2025 SG2 Technologies · Chennai, India · <a href="mailto:info@sg2technologies.com">info@sg2technologies.com</a> · <a href="tel:+917708233529">+91 77082 33529</a><br/>
+  <a href="https://metasight.pentity.com" target="_blank">metasight.pentity.com</a> &nbsp;·&nbsp; <a href="https://threatvantage.pentity.com" target="_blank">threatvantage.pentity.com</a>
+</footer>
+
+</body>
+</html>
